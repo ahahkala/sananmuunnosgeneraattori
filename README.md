@@ -12,10 +12,10 @@ pöytä  lilja   →   liuta  pöljä
 nähdä  teko    →   tehdä  näkö
 ```
 
-**Demo: <https://ahahkala.github.io/sananmuunnosgeneraattori/>**
+**Demo: <https://sananmuunnos.ahahkala.com/>**
 
 Hakusana tallentuu osoitteen `#`-osaan, joten yksittäiseen hakuun voi linkata
-suoraan: <https://ahahkala.github.io/sananmuunnosgeneraattori/#kissa>.
+suoraan: <https://sananmuunnos.ahahkala.com/#kissa>.
 
 Kaikki neljä sanaa (lähtösana, parisana ja molemmat tulokset) tarkistetaan
 n. **993 000 sanamuodon** sanastosta, joka on generoitu Joukahaisen
@@ -23,7 +23,8 @@ perusmuodoista ja taivutusluokista.
 
 ## Käynnistys paikallisesti
 
-Sivu on täysin staattinen – `web/`-hakemiston voi julkaista sellaisenaan;
+Sivu on täysin staattinen – `web/`-hakemiston voi julkaista sellaisenaan.
+Cloudflareen se julkaistaan komennolla `npx wrangler@4 deploy`;
 GitHub Pages -julkaisun hoitaa [`.github/workflows/pages.yml`](.github/workflows/pages.yml).
 Paikallisesti sivu tarvitsee HTTP-palvelimen (`fetch` ei toimi `file://`-osoitteesta).
 

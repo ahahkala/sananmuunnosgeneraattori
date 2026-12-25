@@ -1,0 +1,7 @@
+{
+	// Julkaisu: npx wrangler@4 deploy. Pelkkä web/-hakemisto staattisina tiedostoina, ei Worker-koodia.
+	"name": "sananmuunnosgeneraattori",
+	"compatibility_date": "2026-09-01",
+	"assets": { "directory": "./web" },
+	"routes": [{ "pattern": "sananmuunnos.ahahkala.com", "custom_domain": true }]
+}
